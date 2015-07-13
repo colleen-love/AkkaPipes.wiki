@@ -8,6 +8,18 @@ The first thing to notice are the two type parameters, I and O. I (in) is the ty
 
 Here's a very simple pipe:
 
+
+    public class ByteArrayToStringPipe extends Pipe<byte[], String> {
+        @Override
+        public String ingest(byte[] bytes) {
+            return new String(bytes);
+        }
+    }
+
+The type parameters have been explicitly set for this pipe. The ingest method takes the first type argument (byte[]) as a parameter and returns the second type parameter (String).
+
+Another simple pipe:
+
     public class UppercasePipe extends Pipe<String, String> {
         @Override
         public String ingest(String s) {
@@ -15,19 +27,7 @@ Here's a very simple pipe:
         }
     }
 
-The type parameters have been explicitly set for this uppercase pipe. Now, the ingest method takes the first type argument (String) as a parameter and returns the second type parameter (String). This is a normal pipe because it transforms the object in some way.
-
-Another simple pipe:
-
-    public class ByteArrayToStringPipe extends Pipe<byte[], String> {
-    
-        @Override
-        public String ingest(byte[] bytes) {
-            return new String(bytes);
-        }
-    }
-
-This pipe transforms an object of the first type argument (byte array) into an object of the second type argument (String).
+This pipe takes a string argument and returns a string. This is still considered a normal pipe because it transforms the object in some way.
 
 It's possible to leave type arguments in the class. For example:
 
