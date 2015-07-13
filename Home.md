@@ -7,3 +7,5 @@
 [Pipe Configuration](https://github.com/collinscangarella/AkkaPipes/wiki/Pipe-Configuration)
 
 [Pipe Building](https://github.com/collinscangarella/AkkaPipes/wiki/Pipe-Building)
+
+[Under the Hood](https://github.com/collinscangarella/AkkaPipes/wiki/Under-the-Hood)
