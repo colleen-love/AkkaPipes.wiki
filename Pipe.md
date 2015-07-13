@@ -1,5 +1,3 @@
-##Pipe
-
 Pipes are pretty simple. There are very few things that need to be overridden when creating a new pipe. Here's the pipe's parent class:
 
     public abstract class Pipe<I, O> {
