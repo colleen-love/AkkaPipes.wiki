@@ -11,5 +11,3 @@
 [Exception Handling](https://github.com/collinscangarella/AkkaPipes/wiki/Exception-Handling)
 
 [Testing](https://github.com/collinscangarella/AkkaPipes/wiki/Testing)
-
-[Under the Hood](https://github.com/collinscangarella/AkkaPipes/wiki/Under-the-Hood)
