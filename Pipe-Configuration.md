@@ -1,4 +1,4 @@
-Pipes are configured in the Schematic class. Think of a schematic as a tree. There is only one root, from which nodes can be added. Each node has it's own class, children, wrapper, and error handler. Each wrapper and error handler can also be wrapped (ad infinitum), if necessary. 
+Pipes are configured in the Schematic class; schematics are trees. There is only one root, from which pipe nodes can be added. Each pipe has it's own class, children, wrapper, and error handler. Each wrapper and error handler can also be wrapped (ad infinitum), if necessary. 
 
 The schematic class must be instantiated using the root pipe. 
 
