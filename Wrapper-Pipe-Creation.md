@@ -1,4 +1,4 @@
-For a crash course in akka actors, check out [the official documentation](http://doc.akka.io/docs/akka/snapshot/java.html). Since wrapper pipes deal with the ActorRefs of their innerpipes, it's a good idea to understand the akka framework before creating one of these.
+For a crash course in akka actors, check out the [official documentation](http://doc.akka.io/docs/akka/snapshot/java.html). Since wrapper pipes deal with the ActorRefs of their inner pipes, it's a good idea to understand the akka framework before creating one of these.
 
 Wrapper pipes look a lot like the other types of pipes at first glance - here's the parent class:
 
