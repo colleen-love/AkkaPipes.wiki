@@ -1,4 +1,4 @@
-Pipes are build in the following way, for each pipe in the schematic starting with the root:
+Pipes are built in the following way, for each pipe in the schematic starting with the root:
 
 1. The outermost wrapper object is instantiated (or the pipe itself if no wrappers exist).
 
