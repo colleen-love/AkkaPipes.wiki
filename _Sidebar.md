@@ -1,14 +1,16 @@
-[Pipe Creation](https://github.com/collinscangarella/AkkaPipes/wiki/Pipe-Creation)
+Creation:
 
-* [Pipe](https://github.com/collinscangarella/AkkaPipes/wiki/Pipe)
+* [Pipe Creation](https://github.com/collinscangarella/AkkaPipes/wiki/Pipe-Creation)
 
-* [MultiPipe](https://github.com/collinscangarella/AkkaPipes/wiki/MultiPipe)
+** [Pipe](https://github.com/collinscangarella/AkkaPipes/wiki/Pipe)
 
-* [FilterPipe](https://github.com/collinscangarella/AkkaPipes/wiki/FilterPipe)
+** [MultiPipe](https://github.com/collinscangarella/AkkaPipes/wiki/MultiPipe)
 
-* [SideEffectPipe](https://github.com/collinscangarella/AkkaPipes/wiki/SideEffectPipe)
+** [FilterPipe](https://github.com/collinscangarella/AkkaPipes/wiki/FilterPipe)
 
-[Wrapper Pipe Creation](https://github.com/collinscangarella/AkkaPipes/wiki/Wrapper-Pipe-Creation)
+** [SideEffectPipe](https://github.com/collinscangarella/AkkaPipes/wiki/SideEffectPipe)
+
+* [Wrapper Pipe Creation](https://github.com/collinscangarella/AkkaPipes/wiki/Wrapper-Pipe-Creation)
 
 [Pipe Configuration](https://github.com/collinscangarella/AkkaPipes/wiki/Pipe-Configuration)
 
