@@ -8,7 +8,7 @@ Pipes are built in the following way, for each pipe in the schematic starting wi
 
 4. The outermost wrapper/pipe is initialized.
 
-Initialization differs for wrappers and normal pipes. If the outermost class is a wrapper, the message contains a list of inner classes, a list of downstream pipes, and an error handler. When the WrapperPipe's buildInnerPipe() method is called, the outermost inner class is instantiated and initialized. This InitializationMessage for a pipe contains the downstream pipes and the error handler which were passed to the wrapper in the first InitializationMessage.
+Initialization differs for wrappers and normal pipes. If the outermost class is a wrapper, the message contains a list of inner classes, a list of downstream pipes, and an error handler. When the WrapperPipe's buildInnerPipe() method is called, the outermost inner class is instantiated and initialized. The InitializationMessage for a regular pipe contains the downstream pipes and the error handler which were passed to the wrapper in the first InitializationMessage.
 
 After initialization pipes follow a simple paradigm for normal operation. They receive messages, ingest messages, and send messages. The null checking and initialization code has been removed from the code here.
 
